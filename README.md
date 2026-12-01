@@ -103,14 +103,14 @@ semester-project milestone.
 | 2. Supervised learning | 3 | Jan. 25 | Regression models | Project guidelines released |
 | | 4 | Feb. 1 | Classification models; model selection and hyperparameter optimization | Assignment 1 due |
 | 3. Unsupervised learning | 5 | Feb. 8 | Clustering | Quiz 1; Assignment 2 released; project teams formed |
-| | 6 | Feb. 15 | Curse of dimensionality; linear dimensionality reduction (PCA) | Project proposal due |
+| | 6 | Feb. 15 | Curse of dimensionality; linear dimensionality reduction (PCA) | Project check-in 1 (proposal) |
 | 4. Neural networks | 7 | Feb. 22 | Feed-forward neural networks | Assignment 2 due |
 | | 8 | Mar. 1 | Feed-forward neural networks (cont.) | Midterm exam; Assignment 3 released |
 | — | — | Mar. 8 | *Spring break (to be confirmed)* | |
-| 5. Deep architectures | 9 | Mar. 15 | Convolutional neural networks | |
-| | 10 | Mar. 22 | Nonlinear dimensionality reduction (autoencoders, RBMs) | Assignment 3 due; Quiz 2; project check-in 1 (data and baseline) |
+| 5. Deep architectures | 9 | Mar. 15 | Convolutional neural networks | Project check-in 2 (classical baselines) |
+| | 10 | Mar. 22 | Nonlinear dimensionality reduction (autoencoders, RBMs) | Assignment 3 due; Quiz 2 |
 | 6. Sequences and generative AI | 11 | Mar. 29 | Time-series and sequence modeling: ARIMA, recurrent neural networks | |
-| | 12 | Apr. 5 | Special topics: transformers, generative AI | Project check-in 2 (models and evaluation) |
+| | 12 | Apr. 5 | Special topics: transformers, generative AI | Project check-in 3 (deep models) |
 | 7. Reinforcement learning and wrap-up | 13 | Apr. 12 | Reinforcement learning; course review | |
 | | 14 | Apr. 19 | Project presentations | Final presentations |
 | Exam week | 15 | Apr. 26 | Final exam | Final exam; project report and code due |
@@ -132,15 +132,17 @@ semester-project milestone.
 
 ## Semester Project
 
-Students work in teams of three to four (formed within each section) on an end-to-end machine learning project using
-a real dataset. The project applies the course's methods to a problem the team chooses and is assessed in stages,
-one milestone per module.
+Students work in teams of at most two (formed within each section) on a real-world problem chosen from a list of
+public benchmarks and past Kaggle competitions (medical and satellite images, audio, text, DNA sequences, retail
+time series). The project grows with the course and is assessed in stages, one milestone per module.
 
 Each project is expected to:
 
-- Define a clear prediction or discovery task and describe the dataset.
-- Build a simple baseline, then at least two models from the course, at least one of them a neural network.
-- Validate correctly (cross-validation; sequential cross-validation for time-ordered data) and tune hyperparameters.
+- Climb a model ladder on one fixed evaluation protocol: trivial baseline, simple models, tuned classical models,
+  a feed-forward neural network, a first deep model, and then a performance push (transfer learning,
+  augmentation, regularization, ensembling), one logged change at a time.
+- Validate correctly (cross-validation; sequential cross-validation for time-ordered data).
+- Track every run in an experiment log, and report a leaderboard, a progress chart, and an ablation table.
 - Analyze errors and explain what the models get wrong and why.
 - Deliver reproducible code (a notebook or repository) and document any use of generative AI.
 
@@ -148,9 +150,9 @@ Each project is expected to:
 |---|---|
 | Guidelines released | Week 3 |
 | Teams formed | Week 5 |
-| Proposal | Week 6 |
-| Check-in 1: data and baseline | Week 10 |
-| Check-in 2: models and evaluation | Week 12 |
+| Check-in 1: proposal | Week 6 |
+| Check-in 2: classical baselines (Rungs 0–3, through the MLP) | Week 9 |
+| Check-in 3: deep models and first improvements | Week 12 |
 | Final presentations | Week 14 |
 | Report and code | Exam week |
 
