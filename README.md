@@ -9,7 +9,8 @@ the course, organized so that materials are easy to find. Materials from earlier
 [Past Semesters Archive](#past-semesters-archive).
 
 > **Note:** CIS 678 is next offered in **Winter 2027** (classes begin the week of Jan. 11, 2027). The schedule below is
-> tentative and based on the Winter 2026 offering; it will be updated when the Winter 2027 syllabus is released.
+> tentative: it is based on the Winter 2026 offering, with content posted in two-week modules and a new semester
+> project, and will be updated when the Winter 2027 syllabus is released.
 > Blackboard remains the official channel for announcements, due dates, submissions, and grades.
 
 ---
@@ -42,8 +43,8 @@ flowchart LR
 
 ## Quick Links
 
-- [Tentative Course Schedule (Winter 2027)](#tentative-course-schedule-winter-2027) · [Weekly Updates](#weekly-updates-winter-2027)
-- [Assessment](#assessment) · [Recommended References](#recommended-references)
+- [Tentative Course Schedule (Winter 2027)](#tentative-course-schedule-winter-2027) · [Biweekly Updates](#biweekly-updates-winter-2027)
+- [Assessment](#assessment) · [Semester Project](#semester-project) · [Recommended References](#recommended-references)
 - [Past Semesters Archive](#past-semesters-archive)
 
 ---
@@ -87,42 +88,73 @@ By the end of this course, students should be able to:
 
 ## Tentative Course Schedule (Winter 2027)
 
-> **Note:** This schedule carries the Winter 2026 plan forward to Winter 2027 dates. Spring break is shown in the same
-> position as in Winter 2026 and will be confirmed against the GVSU academic calendar. The schedule is subject to
+The course runs in seven two-week **modules**, followed by exam week. Each module's materials are posted together at
+its start (see [Biweekly Updates](#biweekly-updates-winter-2027)), and each module ends with an assessment or a
+semester-project milestone.
+
+> **Note:** This schedule carries the Winter 2026 topics forward to Winter 2027 dates. Spring break is shown in the
+> same position as in Winter 2026 and will be confirmed against the GVSU academic calendar. The schedule is subject to
 > change.
 
-| Week | Week of | Topic | Activity |
-|---|---|---|---|
-| 1 | Jan. 11 | Course introduction; math and probability basics | Course introduction & networking |
-| 2 | Jan. 18 | General idea of ML: polynomial curve fitting; least squares and maximum likelihood | Assignment 1 |
-| 3 | Jan. 25 | Supervised learning: regression models | |
-| 4 | Feb. 1 | Classification models; model selection and hyperparameter optimization | Assignment 1 due |
-| 5 | Feb. 8 | Unsupervised learning: clustering | Assignment 2; Quiz 1 |
-| 6 | Feb. 15 | Curse of dimensionality; linear dimensionality reduction (PCA) | |
-| 7 | Feb. 22 | Deep learning: feed-forward neural networks | Assignment 2 due |
-| 8 | Mar. 1 | Feed-forward neural networks (cont.) | Assignment 3; Midterm exam |
-| — | Mar. 8 | *Spring break (to be confirmed)* | |
-| 9 | Mar. 15 | Convolutional neural networks | Assignment 3 due |
-| 10 | Mar. 22 | Nonlinear dimensionality reduction (autoencoders, RBMs) | Assignment 4; Quiz 2 |
-| 11 | Mar. 29 | Time-series and sequence modeling: ARIMA, recurrent neural networks | |
-| 12 | Apr. 5 | Special topics: transformers, generative AI | |
-| 13 | Apr. 12 | Reinforcement learning | Assignment 4 due |
-| 14 | Apr. 19 | Course review | |
-| 15 | Apr. 26 | Final exam week | Final exam |
+| Module | Week | Week of | Topic | Assessments and project |
+|---|---|---|---|---|
+| 1. Foundations | 1 | Jan. 11 | Course introduction; math and probability basics | |
+| | 2 | Jan. 18 | General idea of ML: polynomial curve fitting; least squares and maximum likelihood | Assignment 1 released |
+| 2. Supervised learning | 3 | Jan. 25 | Regression models | Project guidelines released |
+| | 4 | Feb. 1 | Classification models; model selection and hyperparameter optimization | Assignment 1 due |
+| 3. Unsupervised learning | 5 | Feb. 8 | Clustering | Quiz 1; Assignment 2 released; project teams formed |
+| | 6 | Feb. 15 | Curse of dimensionality; linear dimensionality reduction (PCA) | Project proposal due |
+| 4. Neural networks | 7 | Feb. 22 | Feed-forward neural networks | Assignment 2 due |
+| | 8 | Mar. 1 | Feed-forward neural networks (cont.) | Midterm exam; Assignment 3 released |
+| — | — | Mar. 8 | *Spring break (to be confirmed)* | |
+| 5. Deep architectures | 9 | Mar. 15 | Convolutional neural networks | |
+| | 10 | Mar. 22 | Nonlinear dimensionality reduction (autoencoders, RBMs) | Assignment 3 due; Quiz 2; project check-in 1 (data and baseline) |
+| 6. Sequences and generative AI | 11 | Mar. 29 | Time-series and sequence modeling: ARIMA, recurrent neural networks | |
+| | 12 | Apr. 5 | Special topics: transformers, generative AI | Project check-in 2 (models and evaluation) |
+| 7. Reinforcement learning and wrap-up | 13 | Apr. 12 | Reinforcement learning; course review | |
+| | 14 | Apr. 19 | Project presentations | Final presentations |
+| Exam week | 15 | Apr. 26 | Final exam | Final exam; project report and code due |
 
 ---
 
 ## Assessment
 
-Based on the Winter 2026 syllabus; the Winter 2027 syllabus will confirm the weights.
-
 | Component | Weight |
 |---|---|
-| Weekly reflections (attendance & participation 2%, class engagement 3%) | 5% |
-| Homework assignments | 40% |
-| Quizzes (two) | 15% |
+| Assignments (three) and quizzes (two) | 40% |
 | Midterm exam | 15% |
+| Semester project (proposal, check-ins, presentation, report) | 20% |
 | Final exam | 25% |
+
+> **Note:** Weights are planned for Winter 2027 and will be confirmed in the syllabus.
+
+---
+
+## Semester Project
+
+Students work in teams of three to four (formed within each section) on an end-to-end machine learning project using
+a real dataset. The project applies the course's methods to a problem the team chooses and is assessed in stages,
+one milestone per module.
+
+Each project is expected to:
+
+- Define a clear prediction or discovery task and describe the dataset.
+- Build a simple baseline, then at least two models from the course, at least one of them a neural network.
+- Validate correctly (cross-validation; sequential cross-validation for time-ordered data) and tune hyperparameters.
+- Analyze errors and explain what the models get wrong and why.
+- Deliver reproducible code (a notebook or repository) and document any use of generative AI.
+
+| Milestone | Due |
+|---|---|
+| Guidelines released | Week 3 |
+| Teams formed | Week 5 |
+| Proposal | Week 6 |
+| Check-in 1: data and baseline | Week 10 |
+| Check-in 2: models and evaluation | Week 12 |
+| Final presentations | Week 14 |
+| Report and code | Exam week |
+
+Project guidelines, team lists, and document and presentation templates will be linked here when they are released.
 
 ---
 
@@ -146,10 +178,11 @@ folder will be added when the semester begins.
 
 ---
 
-## Weekly Updates (Winter 2027)
+## Biweekly Updates (Winter 2027)
 
-Materials will be posted here each week once the semester begins (week of Jan. 11, 2027), newest week first. Until
-then, the [Winter 2026 slides](#past-semesters-archive) show what the course covered most recently.
+Course content is posted one module (two weeks) at a time, at the start of each module; the newest module is listed
+first. Materials will appear here from the week of Jan. 11, 2027. Until then, the
+[Winter 2026 slides](#past-semesters-archive) show what the course covered most recently.
 
 ---
 
